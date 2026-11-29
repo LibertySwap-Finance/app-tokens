@@ -1,6 +1,6 @@
 {
     "name": "LibertyX Tokens",
-    "timestamp": "2026-11-26T06:48:15.209Z",
+    "timestamp": "2026-11-29T10:24:20.040Z",
     "version": {
         "major": 1,
         "minor": 2,
@@ -6588,6 +6588,14 @@
             "symbol": "VSD",
             "decimals": 18,
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0xA54c05EBba92fa461003ABee4Cb3B2027E293AF6.png"
+        },
+        {
+            "chainId": 1,
+            "address": "0x7A58c0Be72BE218B41C608b7Fe7C5bB630736C71",
+            "name": "ConstitutionDAO",
+            "symbol": "PEOPLE",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x7A58c0Be72BE218B41C608b7Fe7C5bB630736C71.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
