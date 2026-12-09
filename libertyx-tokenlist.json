@@ -6596,6 +6596,22 @@
             "symbol": "PEOPLE",
             "decimals": 18,
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x7A58c0Be72BE218B41C608b7Fe7C5bB630736C71.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x1c8a72c923391013516f095a94fC5B6325fDe7AF",
+            "name": "MetaGoat",
+            "symbol": "MGOAT",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x1c8a72c923391013516f095a94fC5B6325fDe7AF.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x42f041c3F04F96443836Ec59a7F137fc68588A29",
+            "name": "Goat Bucks",
+            "symbol": "gUSD",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x42f041c3F04F96443836Ec59a7F137fc68588A29.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
