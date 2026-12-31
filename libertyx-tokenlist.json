@@ -1,6 +1,6 @@
 {
     "name": "LibertyX Tokens",
-    "timestamp": "2026-12-16T09:42:28.169Z",
+    "timestamp": "2026-12-31T16:16:25.945Z",
     "version": {
         "major": 1,
         "minor": 3,
@@ -7266,6 +7266,14 @@
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0xc75c9C2751e9F2B92aD09E9F42Bf20C57219cA78.png",
             "decimals": 18,
             "isNative": false
+        },
+        {
+            "chainId": 369,
+            "address": "0xfEF9381F788b093B63C3AB54D0C78d85Fa71b4E7",
+            "name": "Inflow: Protocol X",
+            "symbol": "IPX",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0xfEF9381F788b093B63C3AB54D0C78d85Fa71b4E7.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
