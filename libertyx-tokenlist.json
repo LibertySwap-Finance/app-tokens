@@ -1,6 +1,6 @@
 {
     "name": "LibertyX Tokens",
-    "timestamp": "2026-12-31T16:17:34.419Z",
+    "timestamp": "2026-12-31T18:37:21.661Z",
     "version": {
         "major": 1,
         "minor": 3,
@@ -7282,6 +7282,14 @@
             "symbol": "FINK",
             "decimals": 18,
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x578f94F729D41983b77a07650517479e409c329B.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x06ac4D6886Bb835441f5BfF02bC298B72dBAf348",
+            "name": "Colby",
+            "symbol": "COLBY",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x06ac4D6886Bb835441f5BfF02bC298B72dBAf348.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
