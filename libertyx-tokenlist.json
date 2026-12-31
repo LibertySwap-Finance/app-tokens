@@ -1,6 +1,6 @@
 {
     "name": "LibertyX Tokens",
-    "timestamp": "2026-12-31T16:16:25.945Z",
+    "timestamp": "2026-12-31T16:17:34.419Z",
     "version": {
         "major": 1,
         "minor": 3,
@@ -7274,6 +7274,14 @@
             "symbol": "IPX",
             "decimals": 18,
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0xfEF9381F788b093B63C3AB54D0C78d85Fa71b4E7.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x578f94F729D41983b77a07650517479e409c329B",
+            "name": "BaalRock",
+            "symbol": "FINK",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x578f94F729D41983b77a07650517479e409c329B.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
